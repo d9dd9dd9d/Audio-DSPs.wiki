@@ -4,6 +4,11 @@ Welcome to the Audio-DSPs wiki!
 
 In this wiki I will track the documentation progress.
 
+[] framework
+[] algorithms
+[] code snippet
+[] examples
+
 
       for( nCh = 0; nCh < Channelcount; nCh++ )
         {
